@@ -16,7 +16,7 @@ This guide has been further sub-divided into two parts, running the node and exp
 <details>
 <summary>Part 1</summary>
 
-#### Server Setup:
+#### Server Setup
 
 <details>
 <summary>systemd</summary>
@@ -66,7 +66,7 @@ WantedBy=multi-user.target
 
 </details>
 
-#### Exposing The Node:
+#### Exposing The Node
 
 <details>
 <summary>🌟 CloudFlare Tunnel</summary>
@@ -106,5 +106,5 @@ cloudflared tunnel run
 </details>
 
 <sup>\*_more guides coming whenever i feel like it_</sup>
-
 </details>
+
