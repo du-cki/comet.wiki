@@ -159,7 +159,7 @@ After getting the extension and setting it up (you will be prompted with a few q
  - Step 2: Scroll down and click on the "Upload to Nebula ✨" Option,
 <img src="https://github.com/du-cki/comet/blob/master/.github/assets/image_2.png?raw=true" width=25% height=25%>
 <br>
-<sup>*it may be at the very bottom (or not there at all), you can click the "Edit Actions" button to bring up all the actions, then find the shortcut, and add it.</sup>
+<sup>*it may be at the very bottom (or not there at all), you can click the "Edit Actions" button to bring up all the actions, then find the shortcut, and add it.</sup> <br>
  - Step 3: Profit. The direct URL will be automatically copied.
 </details>
 
