@@ -42,7 +42,7 @@ After=network-online.target
 Type=simple
 WorkingDirectory=/path/to/comet
 ExecStart=/path/to/cargo run # you can get the location of `cargo` by `pwd cargo`
-User=faaz
+User=ubuntu # change this to your user.
 Restart=always
 TimeoutStopSec=10
 
