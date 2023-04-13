@@ -2,7 +2,8 @@
 
 a [default configuration](https://github.com/du-cki/comet/blob/master/comet-config.toml) with the file name `comet-config.toml` will be provided in this template when you first clone the project. Fill in the config values where necessary, leave it be if you don't want to change it.
 
-It is also Necessary to put this file in the same CWD as your node so it can read from it.
+It is also necessary to put this file in the same CWD as your node so it can read from it.
+
 
 ### Setup
 
