@@ -71,7 +71,8 @@ WantedBy=multi-user.target
 <details>
 <summary>🌟 CloudFlare Tunnel</summary>
 
-###### This is especially convenient if you don't have an public IP to expose too.
+<sup>(This is especially convenient if you don't have an public IP to expose too.)</sup> <br>
+
 This guide assumes you have a [`cloudflare`](https://www.cloudflare.com/) account and the [`cloudflared`](https://github.com/cloudflare/cloudflared#installing-cloudflared) CLI installed & logged in.  
 
 - Create a tunnel with:
@@ -104,6 +105,6 @@ cloudflared tunnel run
 - To run the program forever, take a look at [this guide](https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/install-and-setup/tunnel-guide/local/as-a-service/).
 </details>
 
-###### \*_more guides coming whenever i feel like it_
+<sup>\*_more guides coming whenever i feel like it_</sup>
 
 </details>
