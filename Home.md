@@ -156,7 +156,7 @@ After getting the extension and setting it up (you will be prompted with a few q
  - Step 1: Click on the <img src="https://github.com/du-cki/comet/blob/master/.github/assets/share.png?raw=true" width="25" height="22"> (share) icon
 <img src="https://github.com/du-cki/comet/blob/master/.github/assets/image_1.png?raw=true" width=25% height=25%>
 
- - Step 2: Scroll down and click on the "Upload to Nebula ✨" Option,
+ - Step 2: Scroll down and click on the "Upload to Comet ✨" Option,
 <img src="https://github.com/du-cki/comet/blob/master/.github/assets/image_2.png?raw=true" width=25% height=25%>
 <br>
 <sup>*it may be at the very bottom (or not there at all), you can click the "Edit Actions" button to bring up all the actions, then find the shortcut, and add it.</sup> <br>
