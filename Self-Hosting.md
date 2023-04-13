@@ -11,12 +11,14 @@ The setup has been divided into two parts (and further sub-divided for your conv
 and setting up the `client`. At any point do you feel confused, Please refer back to this guide. Open an
 [`issue`](/issues)/[`discussion`](/discussions) thread if you're still confused.
 
-This guide has been further sub-divided into two parts, running the node and exposing the node. 
 
 <details>
+<br>
+This guide has been further sub-divided into two parts, running the node and exposing the node.
+
 <summary>Part 1</summary>
 
-#### Server Setup
+### Server Setup
 
 <details>
 <summary>systemd</summary>
@@ -66,7 +68,7 @@ WantedBy=multi-user.target
 
 </details>
 
-#### Exposing The Node
+### Exposing The Node
 
 <details>
 <summary>🌟 CloudFlare Tunnel</summary>
