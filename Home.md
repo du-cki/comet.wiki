@@ -147,7 +147,12 @@ Here's a basic config for [ShareX](https://getsharex.com/), put this in a file w
 
 <details>
 <summary>iOS Shortcuts</summary>
-This is a neat way to do stuff if you have an iOS device with shortcuts. Get this [shortcut](...)
+<br>
+
+You can get [this](https://www.icloud.com/shortcuts/6402f17417a14a9d9b6b147ec8ffd362) Apple [Shortcuts](https://en.wikipedia.org/wiki/Shortcuts_(app)) to easily upload on iOS devices. 
+
+Here's an example of uploading an image: 
+
 </details>
 
 <details>
