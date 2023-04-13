@@ -110,3 +110,155 @@ cloudflared tunnel run
 <sup>\*_more guides coming whenever i feel like it_</sup>
 </details>
 
+
+---
+
+
+<details>
+<summary>Part 2</summary>
+<br>
+There are a few different ways to get an client up and ready. <br>
+
+<sup> (Note: These configs are assuming you have default routes setup. If you have changed some routes, change it in the config also to reflect changes.) </sup>
+  <br>
+  
+<details>
+<summary>ShareX</summary>
+Here's a basic config for [ShareX](https://getsharex.com/), put this in a file with the extension `sxcu` and switch up the values with `$[...]` in it.
+  
+```json
+{
+    "Name": "comet-node",
+    "Version": "14.0.0", 
+    "DestinationType": "ImageUploader, FileUploader",
+    "RequestMethod": "POST",
+    "RequestURL": "$[BASE_URL]/upload", 
+    "Body": "MultipartFormData",
+    "FileFormName": "file",
+    "Headers": {
+      "Authorization": "$[AUTH_KEY]"
+    },
+    "URL": "$[BASE_URL]{json:file_url}",
+    "DeletionURL": "$[BASE_URL]/delete/{json:deletionUrl}",
+    "ErrorMessage": "{json:message}"
+}
+```
+</details>
+
+<details>
+<summary>iOS Shortcuts</summary>
+This is a neat way to do stuff if you have an iOS device with shortcuts. Get this [shortcut](...)
+</details>
+
+<details>
+<summary>HTTP API</summary>
+
+These are the HTTP routes by default of comet. The routes marked with "🔒" are authenticated routes. 
+<br>
+
+__**Authentication**__ <br>
+
+You can authenticate yourself by passing the password (set in the config file) into the `Authorization` key of the header.
+<br>
+
+__**Routes**__ <br>
+
+<details>
+<summary>[POST] /upload 🔒</summary>
+<br>
+
+The endpoint to upload a file. 
+<br>
+
+**Example request**:
+
+```sh
+curl -X POST \
+  -H "Authorization: ${PASSWORD}" \
+  -H "Content-Type: multipart/form-data" \
+  -F "file=@/path/to/file" \
+  http://localhost:3000
+```
+
+**Example Response**:
+
+```jsonc
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "file": "xyz",
+  "file_url": "/media/xyz.jpeg",
+  "file_size": "812323"
+}
+```
+
+</details>
+<details>
+<summary>[DELETE] /delete/:media_id [🔒]</summary>
+<br>
+
+The endpoint to delete a previously uploaded file.
+<br>
+
+**Parameters**: <br>
+    - `media_id` - the UID of the file to delete.
+
+<br>
+
+**Example request**:
+
+```sh
+curl -X DELETE \
+  -H "Authorization: ${PASSWORD}" \
+  http://localhost:3000/delete/xyz # note: file must not have an file extension.
+```
+
+**Example Response**:
+
+```jsonc
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "message": "Removed.",
+}
+```
+
+</details>
+<details>
+<summary>[GET] /media/:media_id </summary>
+<br>
+
+The endpoint to get uploaded files.
+<br>
+
+
+**Parameters**: <br>
+    - `media_id` - the UID of the file to retrieve.
+
+<br>
+
+**Example request**:
+
+```sh
+curl -X GET \
+  http://localhost:3000/media/xyz.jpeg
+```
+
+**Example Response**:
+
+```jsonc
+HTTP/1.1 200 OK
+Content-Type: image/jpeg
+Content-Length: [length of image file in bytes]
+
+[Binary image data]
+```
+
+<br>
+</details>
+</details>
+</details>
+</details>
+
