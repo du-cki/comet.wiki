@@ -153,11 +153,11 @@ You can get [this](https://www.icloud.com/shortcuts/6402f17417a14a9d9b6b147ec8ff
 
 After getting the extension and setting it up (you will be prompted with a few questions about your node), you can simply upload a file like this:
 
- - Step 1: Click on the <img src="https://github.com/du-cki/comet/blob/master/.github/assets/share.png?raw=true" width="25" height="22"> (share) icon
-<img src="https://github.com/du-cki/comet/blob/master/.github/assets/image_1.png?raw=true" width=25% height=25%>
+ - Step 1: Click on the <img src="https://github.com/du-cki/comet/blob/master/.github/assets/share.png?raw=true" width="25" height="25"> (share) icon
+<img src="https://github.com/du-cki/comet/blob/master/.github/assets/image_1.png?raw=true" width=50% height=50%>
 
  - Step 2: Scroll down and click on the "Upload to Comet ✨" Option,
-<img src="https://github.com/du-cki/comet/blob/master/.github/assets/image_2.png?raw=true" width=25% height=25%>
+<img src="https://github.com/du-cki/comet/blob/master/.github/assets/image_2.png?raw=true" width=50% height=50%>
 <br>
 <sup>*it may be at the very bottom (or not there at all), you can click the "Edit Actions" button to bring up all the actions, then find the shortcut, and add it.</sup> <br>
  - Step 3: Profit. The direct URL will be automatically copied.
