@@ -149,7 +149,7 @@ Here's a basic config for [ShareX](https://getsharex.com/), put this in a file w
 <summary>iOS Shortcuts</summary>
 <br>
 
-You can get [this](https://www.icloud.com/shortcuts/6402f17417a14a9d9b6b147ec8ffd362) Apple [Shortcuts](https://en.wikipedia.org/wiki/Shortcuts_(app)) to easily upload on iOS devices. 
+You can get [this](https://www.icloud.com/shortcuts/bbb19e6151874b2ab662425f9e371290) Apple Shortcut to easily upload on iOS devices.
 
 After getting the extension and setting it up (you will be prompted with a few questions about your node), you can simply upload a file like this:
 
